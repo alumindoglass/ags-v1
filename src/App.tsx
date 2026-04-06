@@ -150,7 +150,7 @@ const translations: Record<Language, Content> = {
       title: 'Hubungi Kami',
       address: 'Jl. Menteng Niaga, RT.1/RW.8, Ujung Menteng, Kec. Cakung, Kota Jakarta Timur, Jakarta 13960',
       phone: '0811-8000-2535',
-      email: 'info@alumindoglass.com',
+      email: 'alumindoglass@gmail.com',
       mapPlaceholder: 'Peta Lokasi AGS'
     },
     footer: {
