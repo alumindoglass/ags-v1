@@ -21,6 +21,7 @@ import {
   Maximize,
   Layers
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 // --- Types ---
 type Language = 'id' | 'en';
@@ -665,6 +666,7 @@ export default function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
