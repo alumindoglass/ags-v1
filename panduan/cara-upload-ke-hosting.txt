@@ -1,0 +1,41 @@
+CARA MEMASANG WEBSITE DI alumindoglasssolution.com
+==================================================
+
+Isi paket
+  index.html                 Halaman utama
+  assets/css/style.css       Seluruh tampilan (sudah di-build, tanpa CDN Tailwind)
+  assets/js/main.js          Katalog, filter, halaman detail, form, carousel
+  img/                       Semua gambar & logo (lihat PANDUAN-GANTI-GAMBAR.txt)
+  robots.txt, sitemap.xml    Untuk Google
+  .htaccess                  Kompresi & cache (hosting Apache/cPanel)
+
+LANGKAH (cPanel / File Manager)
+1. Minta akses hosting ke pengelola website AGS saat ini
+   (login cPanel, atau akun hosting tempat domain alumindoglasssolution.com).
+2. BACKUP DULU website lama: di File Manager, buka folder public_html,
+   pilih semua file > Compress > unduh file .zip-nya.
+3. Hapus/pindahkan isi lama public_html ke folder lain (mis. public_html/_lama).
+4. Upload file website-ags-produksi.zip ke public_html, lalu klik Extract.
+5. Pastikan susunannya seperti ini (index.html langsung di public_html):
+      public_html/index.html
+      public_html/assets/...
+      public_html/img/...
+6. Buka https://alumindoglasssolution.com dan tekan Ctrl+F5.
+
+Catatan file tersembunyi: .htaccess diawali titik, sehingga kadang tidak
+terlihat. Aktifkan "Show Hidden Files" di pengaturan File Manager.
+Jika website lama juga punya .htaccess (mis. dari WordPress), jangan
+langsung ditimpa. Tanyakan dulu ke pengelola hosting.
+
+JIKA WEBSITE LAMA MEMAKAI WORDPRESS / WEBSITE BUILDER
+Halaman ini adalah HTML statis. Jika domain saat ini dikelola lewat
+WordPress atau website builder (Wix, Hostinger Builder, dll.), mintalah
+pengelola untuk mengarahkan domain ke hosting biasa, atau pasang dulu di
+subdomain untuk ditinjau owner, misalnya:  baru.alumindoglasssolution.com
+
+SETELAH ONLINE
+- Cek pratinjau link di WhatsApp: kirim link ke diri sendiri. Gambar
+  pratinjau memakai img/og-image.jpg.
+- Daftarkan ke Google Search Console dan kirim sitemap.xml.
+- Form di website TIDAK mengirim email; form menyusun pesan dan membuka
+  WhatsApp ke nomor 0811-1221-1211. Pastikan nomor ini aktif dipantau.

@@ -1,0 +1,14 @@
+WEBSITE alumindoglasssolution.com - salinan versi live
+Diambil 12 Desember 2026 dari deploy Netlify yang sedang tayang (deploy 10 Des 2026).
+
+Isi
+- 64 file website statis (HTML, CSS, JS, gambar). Tidak perlu proses build.
+- Halaman utama: index.html, tostem.html, kebijakan-privasi.html.
+- Cara pasang: upload seluruh isi folder ini ke hosting/Netlify (drag & drop folder ke Netlify Deploys).
+  Lihat juga cara-upload-ke-hosting.txt dan panduan-ganti-gambar.txt.
+
+Catatan tracking Google Ads (penting)
+Di Netlify lama, tag Google Ads (AW-18579670685) dan script penanda WhatsApp "(Ref: GA)"
+dipasang lewat fitur Snippet Injection. Di salinan ini, kedua script tersebut SUDAH tertanam
+langsung di index.html, tostem.html, dan kebijakan-privasi.html.
+Jadi saat dipasang di akun AGS, JANGAN tambahkan lagi lewat Snippet Injection agar tidak dobel.

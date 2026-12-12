@@ -1,0 +1,65 @@
+PANDUAN MENGGANTI GAMBAR — WEBSITE PT ALUMINDO GLASS SOLUTION
+================================================================
+
+Cara paling mudah: siapkan foto Anda, beri NAMA FILE YANG SAMA PERSIS
+dengan daftar di bawah, lalu timpa file lama di folder  img/
+Tidak perlu mengubah kode apa pun.
+
+Aturan umum
+- Format: .jpg untuk foto, .png untuk logo (latar transparan).
+- Ukuran file ideal: di bawah 300 KB per foto (kompres dulu di tinypng.com
+  atau squoosh.app) agar website cepat dibuka di HP.
+- Nama file huruf kecil, tanpa spasi, persis seperti di daftar.
+- Setelah mengganti, tekan Ctrl+F5 di browser untuk melihat hasil terbaru.
+
+----------------------------------------------------------------
+A. LOGO
+----------------------------------------------------------------
+logo-mark.png      Ikon heksagon AGS di header          PNG transparan, tinggi ±240 px
+logo-text.png      Tulisan "PT ALUMINDO GLASS SOLUTION"  PNG transparan, ±750 x 66 px
+logo-full.png      Logo lengkap di footer                PNG transparan, lebar ±760 px
+favicon.png        Ikon tab browser                      PNG persegi 64 x 64 px
+og-image.jpg       Pratinjau saat link dibagikan          1200 x 630 px (WA/FB/LinkedIn)
+
+----------------------------------------------------------------
+B. HERO CAROUSEL (paling atas, layar penuh) — lanskap, min. 1920 x 1080 px
+----------------------------------------------------------------
+hero-grants.jpg        Slide 1  (juga dipakai di galeri)
+grants-view.jpg        Slide 2  (juga foto utama GRANTS)
+giesta-entrance.jpg    Slide 3
+view-office.jpg        Slide 4  (juga kartu "Komersial" & galeri)
+Tips: area kiri-bawah foto sebaiknya tidak terlalu ramai karena di situ ada teks.
+
+----------------------------------------------------------------
+C. FOTO PRODUK (kartu katalog & halaman detail) — rasio 4:3, min. 1400 x 1050 px
+----------------------------------------------------------------
+GRANTS        grants-view.jpg, hero-grants.jpg, grants-dining.jpg
+VIEW          view-bedroom.jpg, view-kitchen.jpg, view-study.jpg,
+              view-kitchen-grid.jpg, view-stair.jpg
+IN16          in16.jpg, view-office.jpg
+GIESTA        giesta-door.jpg, giesta-reference.jpg, giesta-entrance.jpg,
+              giesta-panel-2.jpg, giesta-panel-3.jpg
+
+SERI YANG BELUM PUNYA FOTO (saat ini tampil tulisan "Foto menyusul"):
+ATIS, WE PLUS, WE 70, E'Z, NEXSTA, MADELA, FRONTERRA, EXHIDO, UCW-125,
+KCW-75, GRANROOF.
+Untuk menambahkan, cukup simpan fotonya di img/ dengan nama di bawah ini.
+Foto akan tampil otomatis di kartu katalog dan halaman detail, tanpa ubah kode:
+  atis.jpg  we-plus.jpg  we-70.jpg  ez.jpg  nexsta.jpg  madela.jpg
+  fronterra.jpg  exhido.jpg  ucw.jpg  kcw.jpg  granroof.jpg
+
+----------------------------------------------------------------
+D. KARTU & SECTION LAIN
+----------------------------------------------------------------
+grants-dining.jpg     Kartu "Rumah tapak" & "Jendela & Pintu"
+view-bedroom.jpg      Kartu "Apartemen"
+pre-engineered.jpg    Section Tentang (gambar komponen terurai)
+giesta-panel-1/2/3    Section Showroom (3 foto potret 3:4) & banner Showroom
+view-study.jpg        Banner "Hubungi Kami"
+
+----------------------------------------------------------------
+E. GALERI — bebas rasio (tampil bertingkat/masonry)
+----------------------------------------------------------------
+Galeri memakai 12 foto dari daftar di atas. Untuk mengganti judul/keterangan
+foto atau menambah foto proyek AGS sendiri, ubah daftar "PF" di file
+assets/js/main.js (cari teks: const PF = [ ).
